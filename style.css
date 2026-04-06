@@ -1,0 +1,43 @@
+body{
+    margin: 0;
+}
+.container{
+    text-align: center;
+    display: grid;
+    width: auto;
+    height: 800px;
+    grid-template-areas: "header header header header"
+                          "Sidebar Analytics Recent Recent"
+                           "Sidebar statis statis statis"
+                           "footer footer footer footer"
+    
+    
+    ;
+    gap: 20px;
+}
+
+.box1{
+    
+    grid-area: header;
+    background-color: rgb(255, 0, 0);
+}
+.box2{
+    grid-area: Sidebar;
+    background-color: cadetblue;
+}
+.box3{
+    grid-area: Analytics;
+    background-color: blueviolet;
+}
+.box4{
+    grid-area: Recent;
+    background-color: darkcyan;
+}
+.box5{
+    grid-area: statis;
+    background-color: indianred;
+}
+.box6{
+    grid-area: footer;
+    background-color: darkgreen;
+}
